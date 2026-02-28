@@ -1,0 +1,6 @@
+[
+    {"product_id": 1, "name": "Laptop", "price": 1200, "stock": 5},
+    {"product_id": 2, "name": "Mouse", "price": null, "stock": 50},
+    {"product_id": 3, "name": "Keyboard", "price": 80, "stock": null},
+    {"product_id": 4, "name": null, "price": 25, "stock": 100}
+]
